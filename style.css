@@ -1,0 +1,44 @@
+*{
+	font-family: Arial;
+}
+
+body{
+	background-color: powderblue;
+
+}
+
+.container {
+	height: 400px;
+	width: 400px;
+	background-color: white;
+	border-radius: 20px;
+	margin-left: 550px;
+	margin-top: 100px;
+	padding: 10px;
+
+}
+
+.container h1{
+	margin-left: 150px;
+	
+	
+}
+
+#email {
+	height: 30px;
+	width: 200px;
+}
+
+#password {
+	height: 30px;
+	width: 200px;
+}
+
+#lbutton{
+	width: 100px;
+	height: 50px;
+	margin-left: 140px;
+	border-radius: 20px;
+	background-color: grey;
+	
+}
